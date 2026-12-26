@@ -1,0 +1,59 @@
+{
+  "gestures": [
+    {
+      "name": "open_palm",
+      "command": "STOP",
+      "description": "Halt all robot movement immediately"
+    },
+    {
+      "name": "fist",
+      "command": "MOVE FORWARD",
+      "description": "Robot moves in forward direction"
+    },
+    {
+      "name": "pointing",
+      "command": "MOVE BACKWARD",
+      "description": "Robot reverses direction"
+    },
+    {
+      "name": "peace",
+      "command": "TURN LEFT",
+      "description": "Robot rotates counter-clockwise"
+    },
+    {
+      "name": "ok_sign",
+      "command": "TURN RIGHT",
+      "description": "Robot rotates clockwise"
+    },
+    {
+      "name": "thumbs_up",
+      "command": "SPEED UP",
+      "description": "Increase robot movement speed"
+    },
+    {
+      "name": "thumbs_down",
+      "command": "SPEED DOWN",
+      "description": "Decrease robot movement speed"
+    },
+    {
+      "name": "three_fingers",
+      "command": "TURBO / SPRINT",
+      "description": "Maximum speed burst mode"
+    },
+    {
+      "name": "four_fingers",
+      "command": "PATROL MODE",
+      "description": "Robot auto-loops a predefined path"
+    },
+    {
+      "name": "pinch",
+      "command": "PRECISION MODE",
+      "description": "Slow, fine-control movement"
+    },
+    {
+      "name": "l_shape",
+      "command": "SCAN",
+      "description": "Robot scans/rotates 360 degrees in place"
+    }
+  ]
+}
